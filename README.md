@@ -10,3 +10,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 1 | Two Sum | Easy | O(N) | O(N)| [1_Two_Sum.cpp](1_Two_Sum.cpp) |
 | 9 | Palindrome Number | Easy | O(log n) | O(log n) | [9_Palindrome_Number.cpp](9_Palindrome_Number.cpp) |
 | 20 | Valid Parentheses | Easy | O(n) | O(n) | [20_Valid_Parentheses.cpp](20_Valid_Parentheses.cpp) |
+| 21 | Remove Duplicates from Sorted Array | Easy| O(n) | O(1)| [26_Remove_Duplicates_from_Sorted_Array.cpp](26_Remove_Duplicates_from_Sorted_Array.cpp) |
