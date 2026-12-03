@@ -14,3 +14,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 27 | Remove Element | Easy | O(n) | O(1) | [27_Remove Element.cpp](27_Remove_Element.cpp) |
 | 35| Search Insert Position | Easy | O(log n) | O(1) | [35_Search_Insert_Position.cpp](35_Search_Insert_Position.cpp) |
 | 13 | Roman to Integer | Easy | O(n) | O(1) | [13_Roman_to_Integer.cpp](13_Roman_to_Integer.cpp) |
+| 136 | Return No that occurs once in the array | Easy | O(n) | O(1) | [136_Single_Number.cpp](136_Single_Number.cpp) | 
