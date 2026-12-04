@@ -15,3 +15,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 7 | 35 | Search Insert Position | Easy | O(log n) | O(1) | [35_Search_Insert_Position.cpp](35_Search_Insert_Position.cpp) |
 | 8 | 13 | Roman to Integer | Easy | O(n) | O(1) | [13_Roman_to_Integer.cpp](13_Roman_to_Integer.cpp) |
 | 9 | 136 | Single Number | Easy | O(n) | O(1) | [136_Single_Number.cpp](136_Single_Number.cpp) |
+| 10 | 191 | Number of 1(set) bits | Easy | O(1) | O(1) | [191_Number_of_1_Bits.cpp](191_Number_of_1_Bits.cpp) |
