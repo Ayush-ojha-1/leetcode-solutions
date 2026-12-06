@@ -17,3 +17,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 9 | 136 | Single Number | Easy | O(n) | O(1) | [136_Single_Number.cpp](136_Single_Number.cpp) |
 | 10 | 191 | Number of 1(set) bits | Easy | O(1) | O(1) | [191_Number_of_1_Bits.cpp](191_Number_of_1_Bits.cpp) |
 | 11 | 455 | Assign Cookies | Easy | O(N log N + M log M) | O(1) | [455_Assign_Cookies.cpp](455_Assign_Cookies.cpp) | 
+| 12 | 217 | Contains Duplicates | Easy | O(n) avg and O($O(n^2)$) | O(n) | [217_Contains_Duplicate.cpp](217_Contains_Duplicate.cpp) |
