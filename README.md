@@ -18,3 +18,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 10 | 191 | Number of 1(set) bits | Easy | O(1) | O(1) | [191_Number_of_1_Bits.cpp](191_Number_of_1_Bits.cpp) |
 | 11 | 455 | Assign Cookies | Easy | O(N log N + M log M) | O(1) | [455_Assign_Cookies.cpp](455_Assign_Cookies.cpp) | 
 | 12 | 217 | Contains Duplicates | Easy | O(n) avg and O(n²) in worst case | O(n) | [217_Contains_Duplicate.cpp](217_Contains_Duplicate.cpp) |
+| 13 | 1480 | Running Sum of 1d array | Easy | O(n) | O(1) | [1480_Running_Sum_of_1d_Array.cpp](1480_Running_Sum_of_1d_Array.cpp) |
