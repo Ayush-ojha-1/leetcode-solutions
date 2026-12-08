@@ -19,3 +19,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 11 | 455 | Assign Cookies | Easy | O(N log N + M log M) | O(1) | [455_Assign_Cookies.cpp](455_Assign_Cookies.cpp) | 
 | 12 | 217 | Contains Duplicates | Easy | O(n) avg and O(n²) in worst case | O(n) | [217_Contains_Duplicate.cpp](217_Contains_Duplicate.cpp) |
 | 13 | 1480 | Running Sum of 1d array | Easy | O(n) | O(1) | [1480_Running_Sum_of_1d_Array.cpp](1480_Running_Sum_of_1d_Array.cpp) |
+| 14 | 485 | Max Consecutive Ones | Easy | O(n) | O(1) | [485_Max_Consecutive_Ones.cpp](485_Max_Consecutive_Ones.cpp) |
