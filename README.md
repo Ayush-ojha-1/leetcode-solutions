@@ -23,3 +23,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 15 | 219 | Contains Duplicate II | Easy | O(n) | O(n) | [219_Contains_Duplicate_II.cpp](219_Contains_Duplicate_II.cpp) |
 | 16 | 69 | Sqrt of x | Easy | O(log x) | O(1) | [69_Sqrt_x.cpp](69_Sqrt_x.cpp) |
 | 17 | 268 | Missing Number | Easy | O(n log n) | O(1) | [268_Missing_Number.cpp](268_Missing_Number.cpp) |
+| 18 | 278 | first Bad Version | Easy | O(log n) | O(1) | [278_First_Bad_Version.cpp](278_First_Bad_Version.cpp) |
