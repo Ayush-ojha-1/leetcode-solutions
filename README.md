@@ -25,3 +25,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 17 | 268 | Missing Number | Easy | O(n log n) | O(1) | [268_Missing_Number.cpp](268_Missing_Number.cpp) |
 | 18 | 278 | first Bad Version | Easy | O(log n) | O(1) | [278_First_Bad_Version.cpp](278_First_Bad_Version.cpp) |
 | 19 | 349 | Intersection of two arrays | Easy | O(n + m) | O(n) | [349_Intersection_of_Two_Arrays.cpp](349_Intersection_of_Two_Arrays.cpp) |
+| 20 | 350 | Intersection of two arrays II | Easy | O(n + m) | O(n) | [350_Intersection_of_Two_Arrays_II.cpp](350_Intersection_of_Two_Arrays_II.cpp) |
