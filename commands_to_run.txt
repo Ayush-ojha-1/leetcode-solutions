@@ -1,3 +1,3 @@
 git add .
-git commit -m "add solutions"
+git commit -m "added solution for ques no "
 git sync
