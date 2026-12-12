@@ -29,4 +29,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 21 | 367 | Valid Perfect Square | Easy | O(log num) | O(1) | [367_Valid_Perfect_Square.cpp](367_Valid_Perfect_Square.cpp) |
 | 22 | 374 | Guess Number Higher or lower | Easy | O(log n) | O(1) | [374_Guess_Number_Higher_or_Lower.cpp](374_Guess_Number_Higher_or_Lower.cpp)
 | 23 | 704 | Binary search | Easy | O(log n) | O(1) | [704_Binary_Search.cpp](704_Binary_Search.cpp) |
-| 24 | 744 | Find smallest Letter greater than target  | O(log n) | O(1) | [744_Find_Smallest_Letter_Greater_Than_Target.cpp](744_Find_Smallest_Letter_Greater_Than_Target.cpp)
+| 24 | 744 | Find smallest Letter greater than target | Easy | O(log n) | O(1) | [744_Find_Smallest_Letter_Greater_Than_Target.cpp](744_Find_Smallest_Letter_Greater_Than_Target.cpp)
