@@ -27,3 +27,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 19 | 349 | Intersection of two arrays | Easy | O(n + m) | O(n) | [349_Intersection_of_Two_Arrays.cpp](349_Intersection_of_Two_Arrays.cpp) |
 | 20 | 350 | Intersection of two arrays II | Easy | O(n + m) | O(n) | [350_Intersection_of_Two_Arrays_II.cpp](350_Intersection_of_Two_Arrays_II.cpp) |
 | 21 | 367 | Valid Perfect Square | Easy | O(log num) | O(1) | [367_Valid_Perfect_Square.cpp](367_Valid_Perfect_Square.cpp) |
+| 22 | 374 | Guess Number Higher or lower | Easy | O(log n) | O(1) | [374_Guess_Number_Higher_or_Lower.cpp](374_Guess_Number_Higher_or_Lower.cpp)
