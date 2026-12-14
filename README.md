@@ -32,3 +32,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 24 | 744 | Find smallest Letter greater than target | Easy | O(log n) | O(1) | [744_Find_Smallest_Letter_Greater_Than_Target.cpp](744_Find_Smallest_Letter_Greater_Than_Target.cpp) |
 | 25 | 33 | Search in Rotated Sorted Array | Easy | O(log n) | O(1) | [33_Search_in_Rotated_Sorted_Array.cpp](33_Search_in_Rotated_Sorted_Array.cpp) |
 | 26 | 34 | 34 Find First and Last Position of Element in Sorted Array | Easy | O(log n) | O(1) | [34_Find_First_and_Last_Position_of_Element_in_Sorted_Array.cpp](34_Find_First_and_Last_Position_of_Element_in_Sorted_Array.cpp) |
+| 27 | 540 | Single Element in a sorted Array | Easy | O(log n) | O(1) | [540_Single_Element_in_a_Sorted_Array.cpp](540_Single_Element_in_a_Sorted_Array.cpp) |
