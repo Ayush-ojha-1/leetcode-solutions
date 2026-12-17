@@ -35,3 +35,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 27 | 540 | Single Element in a sorted Array | Easy | O(log n) | O(1) | [540_Single_Element_in_a_Sorted_Array.cpp](540_Single_Element_in_a_Sorted_Array.cpp) |
 | 28 | 475 | Heaters | Medium | O((n + m) log m) | O(1) | [475_Heaters.cpp](475_Heaters.cpp) |
 | 29 | 461 | Hamming Distance | Easy | O(1) | O(1) | [461_Hamming_Distance.cpp](461_Hamming_Distance.cpp) |
+| 30 | 1385 | Find the Distance Value Between Two Arrays | Easy | O((n + m) log m) | O(1) | [1385_Find_the_Distance_Value_Between_Two_Arrays.cpp](1385_Find_the_Distance_Value_Between_Two_Arrays.cpp) |
