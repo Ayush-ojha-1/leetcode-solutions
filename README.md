@@ -36,3 +36,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 28 | 475 | Heaters | Medium | O((n + m) log m) | O(1) | [475_Heaters.cpp](475_Heaters.cpp) |
 | 29 | 461 | Hamming Distance | Easy | O(1) | O(1) | [461_Hamming_Distance.cpp](461_Hamming_Distance.cpp) |
 | 30 | 1385 | Find the Distance Value Between Two Arrays | Easy | O((n + m) log m) | O(1) | [1385_Find_the_Distance_Value_Between_Two_Arrays.cpp](1385_Find_the_Distance_Value_Between_Two_Arrays.cpp) |
+| 31 | 81 | Search in Rotated Sorted Array II | Medium | O(log n) avg, O(n) worst | O(1) | [81_Search_in_Rotated_Sorted_Array_II.cpp](81_Search_in_Rotated_Sorted_Array_II.cpp) |
