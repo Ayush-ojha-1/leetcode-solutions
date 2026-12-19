@@ -66,3 +66,7 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Local notes
+commands_to_run.txt
+question_that_is_to_be_tackled.txt
