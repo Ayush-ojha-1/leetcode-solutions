@@ -38,3 +38,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 30 | 1385 | Find the Distance Value Between Two Arrays | Easy | O((n + m) log m) | O(1) | [1385_Find_the_Distance_Value_Between_Two_Arrays.cpp](1385_Find_the_Distance_Value_Between_Two_Arrays.cpp) |
 | 31 | 81 | Search in Rotated Sorted Array II | Medium | O(log n) avg, O(n) worst | O(1) | [81_Search_in_Rotated_Sorted_Array_II.cpp](81_Search_in_Rotated_Sorted_Array_II.cpp) |
 | 32 | 153 | Find Minimum in Rotated Sorted Array | Medium | O(log n) | O(1) | [153_Find_Minimum_in_Rotated_Sorted_Array.cpp](153_Find_Minimum_in_Rotated_Sorted_Array.cpp) |
+| 33 | 162 | Find Peak Element | Medium | O(log n) | O(1) | [162_Find_Peak_Element.cpp](162_Find_Peak_Element.cpp) |
