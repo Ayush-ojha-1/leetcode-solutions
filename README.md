@@ -39,3 +39,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 31 | 81 | Search in Rotated Sorted Array II | Medium | O(log n) avg, O(n) worst | O(1) | [81_Search_in_Rotated_Sorted_Array_II.cpp](81_Search_in_Rotated_Sorted_Array_II.cpp) |
 | 32 | 153 | Find Minimum in Rotated Sorted Array | Medium | O(log n) | O(1) | [153_Find_Minimum_in_Rotated_Sorted_Array.cpp](153_Find_Minimum_in_Rotated_Sorted_Array.cpp) |
 | 33 | 162 | Find Peak Element | Medium | O(log n) | O(1) | [162_Find_Peak_Element.cpp](162_Find_Peak_Element.cpp) |
+| 34 | 875 | Koko Eating Bananas | Medium | O(n log m) | O(1) | [875_Koko_Eating_Bananas.cpp](875_Koko_Eating_Bananas.cpp) |
