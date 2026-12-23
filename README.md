@@ -43,3 +43,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 35 | 1011 | Capacity To Ship Packages Within D Days | Medium | O(n log(sum - max + 1)) | O(1) | [1011_Capacity_To_Ship_Packages_Within_D_Days.cpp](1011_Capacity_To_Ship_Packages_Within_D_Days.cpp) |
 | 36 | 1482 | Minimum Number of Days to Make m Bouquets | Medium | O(n log(max - min)) | O(1) | [1482_Minimum_Number_of_Days_to_Make_m_Bouquets.cpp](1482_Minimum_Number_of_Days_to_Make_m_Bouquets.cpp) |
 | 37 | 1760 | Minimum Limit of Balls in a Bag | Medium | O(n log(max)) | O(1) | [1760_Minimum_Limit_of_Balls_in_a_Bag.cpp](1760_Minimum_Limit_of_Balls_in_a_Bag.cpp) |
+| 38 | 2226 | Maximum Candies Allocated to K Children | Medium | O(n log M) | O(1) | [2226_Maximum_Candies_Allocated_to_K_Children.cpp](2226_Maximum_Candies_Allocated_to_K_Children.cpp) |
