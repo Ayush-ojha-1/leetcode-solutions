@@ -46,3 +46,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 38 | 2226 | Maximum Candies Allocated to K Children | Medium | O(n log M) | O(1) | [2226_Maximum_Candies_Allocated_to_K_Children.cpp](2226_Maximum_Candies_Allocated_to_K_Children.cpp) |
 | 39 | 860 | Lemonade Change | Easy | O(n) | O(1) | [860_Lemonade_Change.cpp](860_Lemonade_Change.cpp) |
 | 40 | 410 | Split Array Largest Sum | Hard | O(n log S) | O(1) | [410_Split_Array_Largest_Sum.cpp](410_Split_Array_Largest_Sum.cpp) |
+| 41 | 561 | Array Partition | Easy | O(n log n) | O(log n) | [561_Array_Partition.cpp](561_Array_Partition.cpp) |
