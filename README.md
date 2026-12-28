@@ -48,3 +48,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 40 | 410 | Split Array Largest Sum | Hard | O(n log S) | O(1) | [410_Split_Array_Largest_Sum.cpp](410_Split_Array_Largest_Sum.cpp) |
 | 41 | 561 | Array Partition | Easy | O(n log n) | O(log n) sort recursion stack or else O(1)| [561_Array_Partition.cpp](561_Array_Partition.cpp) |
 | 42 | 976 | Largest Perimeter Triangle | Easy | O(n log n) | O(log n) sort recursion stack or else O(1)| [976_Largest_Perimeter_Triangle.cpp](976_Largest_Perimeter_Triangle.cpp) |
+| 43 | 1710 | Maximum Units on a Truck | Easy | O(n log n) | O(log n) | [1710_Maximum_Units_on_a_Truck.cpp](1710_Maximum_Units_on_a_Truck.cpp) |
