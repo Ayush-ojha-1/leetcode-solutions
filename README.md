@@ -49,3 +49,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 41 | 561 | Array Partition | Easy | O(n log n) | O(log n) sort recursion stack or else O(1)| [561_Array_Partition.cpp](561_Array_Partition.cpp) |
 | 42 | 976 | Largest Perimeter Triangle | Easy | O(n log n) | O(log n) sort recursion stack or else O(1)| [976_Largest_Perimeter_Triangle.cpp](976_Largest_Perimeter_Triangle.cpp) |
 | 43 | 1710 | Maximum Units on a Truck | Easy | O(n log n) | O(log n) | [1710_Maximum_Units_on_a_Truck.cpp](1710_Maximum_Units_on_a_Truck.cpp) |
+| 44 | 2144 | Minimum Cost of Buying Candies With Discount | Easy | O(n log n) | O(log n) sort recursion stack or else O(1) | [2144_Minimum_Cost_of_Buying_Candies_With_Discount.cpp](2144_Minimum_Cost_of_Buying_Candies_With_Discount.cpp) |
