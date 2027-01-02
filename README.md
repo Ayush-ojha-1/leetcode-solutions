@@ -52,3 +52,4 @@ My LeetCode practice in C++, with a brief summary, approach, and complexity for 
 | 44 | 2144 | Minimum Cost of Buying Candies With Discount | Easy | O(n log n) | O(log n) sort recursion stack or else O(1) | [2144_Minimum_Cost_of_Buying_Candies_With_Discount.cpp](2144_Minimum_Cost_of_Buying_Candies_With_Discount.cpp) |
 | 45 | 1221 | Split a String in Balanced Strings | Easy | O(n) | O(1) | [1221_Split_a_String_in_Balanced_Strings.cpp](1221_Split_a_String_in_Balanced_Strings.cpp) |
 | 46 | 55 | Jump Game | Medium | O(n) | O(1) | [55_Jump_Game.cpp](55_Jump_Game.cpp) |
+| 47 | 1672 | Richest Customer Wealth | Easy | O(m * n) | O(1) | [1672_Richest_Customer_Wealth.cpp](1672_Richest_Customer_Wealth.cpp) |
